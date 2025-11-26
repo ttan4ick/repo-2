@@ -1,3 +1,28 @@
 В получившейся ветке master и удалённой ветке demo есть несколько отличий.
 1. Немного различное содержание файла humans.txt;
 2. В получившейся ветке master нет файла README, в ветке demo данный файл есть.
+
+В удалённом репозитории 11 коммитов:
+Create hometask.txt
+
+add hometask.txt; merged branches
+
+Merge branch 'boots_buttons'
+
+Merge remote-tracking branch 'origin/hat'
+
+Merge remote-tracking branch 'origin/buttons' into boots_buttons
+
+Merge branch 'boots' into boots_buttons
+
+fix readme
+
+dots
+
+README added
+
+boots
+
+heat added
+
+init
